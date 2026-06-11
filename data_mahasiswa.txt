@@ -1,0 +1,20 @@
+210101001,Budi Santoso,Informatika,3.85
+210101002,Siti Aminah,Sistem Informasi,3.92
+210101003,Rian Hidayat,Teknik Elektro,3.45
+210101004,Amanda Putri,Data Science,3.78
+210101005,Eko Prasetyo,Informatika,3.20
+210101006,Dewi Lestari,Sistem Informasi,3.65
+210101007,Feri Irawan,Teknik Elektro,3.10
+210101008,Santi Wijaya,Data Science,3.95
+210101009,Hendra Wijaya,Informatika,3.50
+210101010,Fitriani Anwar,Sistem Informasi,3.70
+210101011,Andi Perkasa,Teknik Elektro,2.95
+210101012,Rina Mahendra,Data Science,3.88
+210101013,Taufik Hidayat,Informatika,3.60
+210101014,Wulan Sari,Sistem Informasi,3.40
+210101015,Bambang Utomo,Teknik Elektro,3.15
+210101016,Citra Kirana,Data Science,3.82
+210101017,Dedi Kurniawan,Informatika,3.33
+210101018,Mega Utami,Sistem Informasi,3.75
+210101019,Aditya Nugroho,Teknik Elektro,3.05
+210101020,Putri Rahayu,Data Science,4.00
